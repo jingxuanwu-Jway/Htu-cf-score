@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-17T06:57:25.400451",
+  "last_update": "2026-12-17T14:03:54.468447",
   "users": [
     {
       "name": "宁思禹",
@@ -76,7 +76,7 @@
       "rank": "specialist",
       "recentContest": "Educational Codeforces Round 197 (Rated for Div. 2)",
       "ratingChange": 62,
-      "solvedCount": 536
+      "solvedCount": 538
     },
     {
       "name": "马傲博",
@@ -231,6 +231,17 @@
       "recentContest": "Educational Codeforces Round 191 (Rated for Div. 2)",
       "ratingChange": 71,
       "solvedCount": 1156
+    },
+    {
+      "name": "栗晟皓",
+      "grade": "2024 级",
+      "handle": "lichenghao",
+      "rating": 1199,
+      "maxRating": 1214,
+      "rank": "newbie",
+      "recentContest": "Codeforces Round 1095 (Div. 2)",
+      "ratingChange": 0,
+      "solvedCount": 74
     },
     {
       "name": "孙艺菲",
