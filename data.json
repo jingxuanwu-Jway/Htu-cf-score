@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-25T05:42:38.255070",
+  "last_update": "2026-12-25T13:17:27.248480",
   "users": [
     {
       "name": "宁思禹",
@@ -21,7 +21,7 @@
       "rank": "specialist",
       "recentContest": "Codeforces Round 1142 (Div. 3)",
       "ratingChange": 97,
-      "solvedCount": 568
+      "solvedCount": 567
     },
     {
       "name": "吴帅甫",
@@ -76,7 +76,7 @@
       "rank": "specialist",
       "recentContest": "Codeforces Round 1141 (Div. 2)",
       "ratingChange": -25,
-      "solvedCount": 639
+      "solvedCount": 635
     },
     {
       "name": "马傲博",
