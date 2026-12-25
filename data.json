@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-25T13:17:27.248480",
+  "last_update": "2026-12-25T19:38:38.312894",
   "users": [
     {
       "name": "宁思禹",
@@ -21,7 +21,7 @@
       "rank": "specialist",
       "recentContest": "Codeforces Round 1142 (Div. 3)",
       "ratingChange": 97,
-      "solvedCount": 567
+      "solvedCount": 568
     },
     {
       "name": "吴帅甫",
@@ -46,6 +46,17 @@
       "solvedCount": 438
     },
     {
+      "name": "李宇恒",
+      "grade": "2025 级",
+      "handle": "liyyuu",
+      "rating": 1553,
+      "maxRating": 1553,
+      "rank": "specialist",
+      "recentContest": "Codeforces Round 1143 (Div. 3)",
+      "ratingChange": 40,
+      "solvedCount": 639
+    },
+    {
       "name": "李海瑜",
       "grade": "2024 级",
       "handle": "iyu0",
@@ -66,17 +77,6 @@
       "recentContest": "Educational Codeforces Round 191 (Rated for Div. 2)",
       "ratingChange": 45,
       "solvedCount": 523
-    },
-    {
-      "name": "李宇恒",
-      "grade": "2025 级",
-      "handle": "liyyuu",
-      "rating": 1513,
-      "maxRating": 1538,
-      "rank": "specialist",
-      "recentContest": "Codeforces Round 1141 (Div. 2)",
-      "ratingChange": -25,
-      "solvedCount": 635
     },
     {
       "name": "马傲博",
