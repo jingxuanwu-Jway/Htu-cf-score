@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-28T07:51:09.726339",
+  "last_update": "2026-12-28T18:44:10.681524",
   "users": [
     {
       "name": "宁思禹",
@@ -21,7 +21,7 @@
       "rank": "specialist",
       "recentContest": "Codeforces Round 1142 (Div. 3)",
       "ratingChange": 97,
-      "solvedCount": 574
+      "solvedCount": 577
     },
     {
       "name": "吴帅甫",
@@ -54,7 +54,7 @@
       "rank": "specialist",
       "recentContest": "Codeforces Round 1143 (Div. 3)",
       "ratingChange": 40,
-      "solvedCount": 640
+      "solvedCount": 641
     },
     {
       "name": "李海瑜",
@@ -143,17 +143,6 @@
       "recentContest": "Codeforces Round 1131 (Div. 3)",
       "ratingChange": 7,
       "solvedCount": 288
-    },
-    {
-      "name": "申海辰",
-      "grade": "2024 级",
-      "handle": "monesytop1",
-      "rating": 1312,
-      "maxRating": 1312,
-      "rank": "pupil",
-      "recentContest": "Codeforces Round 1130 (Div. 2)",
-      "ratingChange": 68,
-      "solvedCount": 216
     },
     {
       "name": "侯轶棠",
