@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-28T18:44:10.681524",
+  "last_update": "2026-12-29T02:15:02.264629",
   "users": [
     {
       "name": "宁思禹",
@@ -143,6 +143,17 @@
       "recentContest": "Codeforces Round 1131 (Div. 3)",
       "ratingChange": 7,
       "solvedCount": 288
+    },
+    {
+      "name": "申海辰",
+      "grade": "2024 级",
+      "handle": "monesytop1",
+      "rating": 1312,
+      "maxRating": 1312,
+      "rank": "pupil",
+      "recentContest": "Codeforces Round 1130 (Div. 2)",
+      "ratingChange": 68,
+      "solvedCount": 216
     },
     {
       "name": "侯轶棠",
