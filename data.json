@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-30T07:43:09.171892",
+  "last_update": "2026-12-30T15:59:41.502685",
   "users": [
     {
       "name": "宁思禹",
@@ -63,9 +63,9 @@
       "rating": 1530,
       "maxRating": 1584,
       "rank": "specialist",
-      "recentContest": "Good Bye 2026",
-      "ratingChange": -54,
-      "solvedCount": 581
+      "recentContest": "无",
+      "ratingChange": 0,
+      "solvedCount": 0
     },
     {
       "name": "吴静轩",
